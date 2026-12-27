@@ -62,7 +62,7 @@
             </div>
         </section>
         <p> this is a settings section</p>
-
+        <hr>
         <div id="window-auth">
 
             <p>to have a critter (and your own profile), you must have an account</p>
@@ -104,7 +104,7 @@
 
         </div>
         <p> this is user registration</p>
-
+        <hr>
         <div id="window-profile">
             <div class="profile">
 
@@ -209,7 +209,7 @@
 
         </div>
         <p>this is a user</p>
-
+        <hr>
         <div id="game-wrapper">
             <div class="game-container" id="game-container">
                 <img class="game-banner" src="/assets/missing.png" alt="">
@@ -254,7 +254,7 @@
         <p>
             this is a game page
         </p>
-
+        <hr>
         <p>
             you can go easily see the homepage but
         </p>
@@ -326,6 +326,113 @@
         </div>
         <p>
             this is the poll display
+        </p>
+        <hr>
+        <div class="settings">
+            <section>
+                <h3>general</h3>
+                <div>
+                    <label for="theme">site theme:</label>
+                    <select name="theme" id="theme-select">
+                        <option value="default">default</option>
+                        <option value="halloween">halloween</option>
+                        <option value="dorfic">dorfic</option>
+                        <option value="faero">f. aero</option>
+                        <option value="goldsource">goldsource</option>
+                        <option value="raptured">raptured</option>
+                        <option value="parchment">parchment</option>
+                        <option value="pleb">Pleb</option>
+                        <!---->
+                    </select>
+                </div>
+                <span class="extra">'default' will display seasonal themes as normal</span><br>
+                <label for="font">font: </label>
+                <select name="font" id="font-select" class="font-select">
+                    <option value="default">default</option>
+                    <option value="opendyslexic" class="opendyslexic">Open Dyslexic</option>
+                    <option value="lexend" class="lexend">Lexend</option>
+                    <option value="couriernew">Courier New</option>
+                    <option value="papyrus">Papyrus</option>
+                    <option value="comicsans">Comic Sans</option>
+                </select><br>
+                <button id="ls" onclick="clear_unused_ls()">clear unused localstorage</button>
+                <hr>
+                <h3>performance</h3>
+                <div>
+                    <div style="display: flex;align-items: center;">
+                        <label for="park-visibility">show park:</label>
+                        <input type="checkbox" name="park-visibility" id="park-visibility">
+                    </div>
+
+                    <div style="display: flex;align-items: center;">
+                        <label for="visible-critters">visible critters:</label>
+                        <input type="range" name="font-size" id="visible-critters-range" min="0" max="40" step="5">
+                        <span id="visible-critters-display">0</span>
+
+                    </div>
+                </div>
+                <hr>
+                <h3>accessibility</h3>
+                <div>
+                    <div style="display: flex;align-items: center;">
+                        <label for="font-size">font size:</label>
+                        <input type="range" name="font-size" id="font-size-range" min="-4" max="4" step="1">
+                        <span id="font-size-display">0px</span>
+                    </div>
+                    <span class="extra">limited support until i manually(?) add a scale to every instance of text</span>
+                </div>
+            </section>
+        </div>
+        <p>
+            example of how site settings look (which doesnt use a section.settings for some reason!?! but thats for
+            tabbing)
+        </p>
+        <hr>
+
+        <div class="list mail" id="mail-list">
+            <a id="mail-0">
+                <span class="mail-title" id="mail-0-title">tewt title 3</span>
+                <span class="mail-timestamp" id="mail-0-timestamp">57 years ago</span>
+                <span class="mail-content" id="mail-0-content">m3</span>
+
+                <div id="mail-0-obtained-display" class="mail-obtained-display" style="">
+                    <span class="mail-obtained">Obtained:</span>
+                    <div class="mail-items" id="mail-0-obtained">
+                        <div title="xmascalendarvoucher"
+                            style="background-image: url(&quot;/assets/items/xmascalendarvoucher.png&quot;);">
+                            <div>x3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <span class="mail-author" id="mail-0-author">sent by testercuziforgot<br></span>
+            </a>
+
+            <a id="mail-1">
+                <span class="mail-title" id="mail-1-title">we</span>
+                <span class="mail-timestamp" id="mail-1-timestamp">57 years ago</span>
+                <span class="mail-content" id="mail-1-content">wef</span>
+
+                <div id="mail-1-obtained-display" class="mail-obtained-display" style="">
+                    <span class="mail-obtained">Obtained:</span>
+                    <div class="mail-items" id="mail-1-obtained">
+                        <div title="xmascalendarvoucher"
+                            style="background-image: url(&quot;/assets/items/xmascalendarvoucher.png&quot;);">
+                            <div>x3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <span class="mail-author" id="mail-1-author">sent by testt</span>
+            </a>
+        </div>
+        <p>
+            how the inbox looks
+        </p>
+        <hr>
+
+        <p>
+            if there's something missing mention it
         </p>
 
         <div class="spacer"></div>
